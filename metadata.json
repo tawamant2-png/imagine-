@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NeonGenesis AI",
+  "description": "A futuristic, multimodal AI playground powered by Gemini 2.5. Experience text, vision, image generation, and speech synthesis in a sleek, neon-drenched interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
